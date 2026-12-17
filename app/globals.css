@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  background: #0c0b09;
+  scroll-behavior: auto;
+}
+
+body {
+  background: transparent;
+  color: #f4efe6;
+}
+
+::selection {
+  background: #e8923c;
+  color: #1a120c;
+}
+
+nextjs-portal {
+  display: none !important;
+}
+
+.kicker {
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #e8923c;
+}
